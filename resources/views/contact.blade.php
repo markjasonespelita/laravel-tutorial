@@ -8,6 +8,16 @@
 </head>
 <body>
     <h1>Contact</h1>
+
+    <form action="{{ url('/process-form') }}" method="get">
+
+        <input type="text" id="fname" name="fname"><br>
+
+        <input type="text" id="lname" name="lname">
+
+        <button>Submit</button>
+    </form>
+
     <a href="{{ url('/') }}">Home</a>
     <a href="{{ url('/contact') }}">Contact</a>
 </body>
